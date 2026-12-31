@@ -1,0 +1,2784 @@
+[
+  {
+    "id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "name": "Qwen2.5 0.5B Instruct",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "question answering",
+      "summarization"
+    ],
+    "description": "A compact multilingual instruction model for general text generation. Use it for short summaries, basic chat, and low resource assistants.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.9355,
+    "cpu_friendly": true,
+    "use_cases": [
+      "tiny language model",
+      "offline chatbot"
+    ],
+    "tags": [
+      "tiny language model",
+      "offline chatbot",
+      "multilingual"
+    ],
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "Qwen/Qwen2.5-7B-Instruct",
+    "name": "Qwen2.5 7B Instruct",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "reasoning",
+      "structured output"
+    ],
+    "description": "A multilingual instruction model for general text tasks. Use it for assistants that return structured text or answer questions from context.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+    "min_vram_gb": 18,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.9551,
+    "cpu_friendly": false,
+    "use_cases": [
+      "chatbot",
+      "JSON generation"
+    ],
+    "tags": [
+      "chatbot",
+      "JSON generation",
+      "multilingual"
+    ],
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+    "name": "DeepSeek R1 Distill Qwen 1.5B",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "math reasoning",
+      "problem solving"
+    ],
+    "description": "A small Qwen model distilled on reasoning traces from DeepSeek R1. Use it for experiments on math and structured reasoning.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+    "min_vram_gb": 5,
+    "license": "MIT",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8153,
+    "cpu_friendly": false,
+    "use_cases": [
+      "logic",
+      "chain of thought"
+    ],
+    "tags": [
+      "logic",
+      "chain of thought",
+      "reasoning"
+    ],
+    "revision": "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "meta-llama/Llama-3.1-8B-Instruct",
+    "name": "Llama 3.1 8B Instruct",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "reasoning",
+      "tool calling"
+    ],
+    "description": "An instruction-tuned multilingual Llama release with long context support. Use it for general assistants and tool invocation prototypes.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "min_vram_gb": 20,
+    "license": "Llama 3.1 Community License",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.9303,
+    "cpu_friendly": false,
+    "use_cases": [
+      "long context",
+      "chatbot"
+    ],
+    "tags": [
+      "long context",
+      "chatbot",
+      "tool use"
+    ],
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "gated": true,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "google/gemma-2-2b-it",
+    "name": "Gemma 2 2B IT",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "question answering",
+      "summarization"
+    ],
+    "description": "A compact instruction-tuned Gemma model for text generation. Use it for small dialogue systems and short summaries.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/google/gemma-2-2b-it",
+    "min_vram_gb": 7,
+    "license": "Gemma Terms of Use",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7772,
+    "cpu_friendly": false,
+    "use_cases": [
+      "assistant",
+      "dialogue"
+    ],
+    "tags": [
+      "assistant",
+      "dialogue",
+      "language model"
+    ],
+    "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+    "gated": true,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "name": "SmolLM2 135M Instruct",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "summarization",
+      "rewriting"
+    ],
+    "description": "A small English instruction model designed for constrained environments. Use it for short text transformations and simple assistant tasks.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "ONNX",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8637,
+    "cpu_friendly": true,
+    "use_cases": [
+      "tiny language model",
+      "offline chatbot"
+    ],
+    "tags": [
+      "tiny language model",
+      "offline chatbot",
+      "on-device"
+    ],
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "microsoft/Phi-3.5-mini-instruct",
+    "name": "Phi 3.5 Mini Instruct",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "reasoning",
+      "question answering"
+    ],
+    "description": "A compact model for multilingual text generation and reasoning. Use it for local assistants and long context question answering.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct",
+    "min_vram_gb": 10,
+    "license": "MIT",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7297,
+    "cpu_friendly": false,
+    "use_cases": [
+      "assistant",
+      "long context"
+    ],
+    "tags": [
+      "assistant",
+      "long context",
+      "multilingual"
+    ],
+    "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "name": "Mistral 7B Instruct v0.3",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "tool calling",
+      "text generation"
+    ],
+    "description": "A Mistral instruction model with support for function calling. Use it for conversational tools and instruction-driven writing.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+    "min_vram_gb": 18,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8766,
+    "cpu_friendly": false,
+    "use_cases": [
+      "assistant",
+      "chatbot"
+    ],
+    "tags": [
+      "assistant",
+      "chatbot",
+      "function calling"
+    ],
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "name": "Qwen2.5 1.5B Instruct GGUF",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "summarization",
+      "question answering"
+    ],
+    "description": "Quantized GGUF builds of the Qwen2.5 instruction model. Use the Q4 variant with a compatible local runner for short assistant and summarization tasks.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "GGUF"
+    ],
+    "popularity_score": 0.721,
+    "cpu_friendly": true,
+    "use_cases": [
+      "GGUF",
+      "llama.cpp"
+    ],
+    "tags": [
+      "GGUF",
+      "llama.cpp",
+      "offline chatbot",
+      "quantization"
+    ],
+    "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+    "gated": false,
+    "hardware_note": "Estimate uses the Q4_K_M build and a short context in a GGUF runner.",
+    "download_files": [
+      "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf"
+    ]
+  },
+  {
+    "id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "name": "Qwen2.5 Coder 0.5B Instruct",
+    "sector": "Code",
+    "tasks": [
+      "code generation",
+      "code explanation"
+    ],
+    "description": "A compact code instruction model with multilingual programming support. Use it for small snippets and basic code questions.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.6753,
+    "cpu_friendly": true,
+    "use_cases": [
+      "coding assistant",
+      "Python"
+    ],
+    "tags": [
+      "coding assistant",
+      "Python",
+      "explain code"
+    ],
+    "revision": "ea3f2471cf1b1f0db85067f1ef93848e38e88c25",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "name": "Qwen2.5 Coder 7B Instruct",
+    "sector": "Code",
+    "tasks": [
+      "code generation",
+      "code repair",
+      "code explanation"
+    ],
+    "description": "An instruction model tuned for programming and related reasoning. Use it for code review, snippet generation, and patch suggestions.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+    "min_vram_gb": 18,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8321,
+    "cpu_friendly": false,
+    "use_cases": [
+      "coding assistant",
+      "debugging"
+    ],
+    "tags": [
+      "coding assistant",
+      "debugging",
+      "Python",
+      "JavaScript"
+    ],
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "bigcode/starcoder2-3b",
+    "name": "StarCoder2 3B",
+    "sector": "Code",
+    "tasks": [
+      "code completion",
+      "fill in the middle"
+    ],
+    "description": "A base code model trained across many programming languages. Use it to suggest editor completions and fill gaps in existing code.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/bigcode/starcoder2-3b",
+    "min_vram_gb": 8,
+    "license": "BigCode OpenRAIL-M",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.652,
+    "cpu_friendly": false,
+    "use_cases": [
+      "autocomplete",
+      "infilling"
+    ],
+    "tags": [
+      "autocomplete",
+      "infilling",
+      "IDE"
+    ],
+    "revision": "733247c55e3f73af49ce8e9c7949bf14af205928",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "deepseek-ai/deepseek-coder-1.3b-base",
+    "name": "DeepSeek Coder 1.3B Base",
+    "sector": "Code",
+    "tasks": [
+      "code completion",
+      "fill in the middle"
+    ],
+    "description": "A compact code model built for completion and infilling. Use it for local editor prototypes and code continuation.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/deepseek-ai/deepseek-coder-1.3b-base",
+    "min_vram_gb": 4,
+    "license": "DeepSeek Model License",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.5817,
+    "cpu_friendly": false,
+    "use_cases": [
+      "autocomplete",
+      "IDE"
+    ],
+    "tags": [
+      "autocomplete",
+      "IDE",
+      "programming"
+    ],
+    "revision": "c919139c3a9b4070729c8b2cca4847ab29ca8d94",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "Salesforce/codegen-350M-mono",
+    "name": "CodeGen 350M Mono",
+    "sector": "Code",
+    "tasks": [
+      "code completion",
+      "Python generation"
+    ],
+    "description": "A small CodeGen checkpoint trained for Python continuation. Use it for experiments with completing Python functions.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Salesforce/codegen-350M-mono",
+    "min_vram_gb": 2,
+    "license": "BSD-3-Clause",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.6103,
+    "cpu_friendly": true,
+    "use_cases": [
+      "autocomplete",
+      "Python"
+    ],
+    "tags": [
+      "autocomplete",
+      "Python",
+      "small code model"
+    ],
+    "revision": "d9107f71cca463240db1143f4a75a927a27fcb27",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "Salesforce/codet5-small",
+    "name": "CodeT5 Small",
+    "sector": "Code",
+    "tasks": [
+      "code summarization",
+      "code understanding"
+    ],
+    "description": "An encoder-decoder checkpoint for code and natural language. Use it as a starting point for supervised code summarization and classification.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Salesforce/codet5-small",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.5802,
+    "cpu_friendly": true,
+    "use_cases": [
+      "docstrings",
+      "code to text"
+    ],
+    "tags": [
+      "docstrings",
+      "code to text",
+      "fine tuning"
+    ],
+    "revision": "b1ee9570c289f21b5922b9c768a1ce12957bf968",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "Ultralytics/YOLOv8",
+    "name": "Ultralytics YOLOv8",
+    "sector": "Computer Vision",
+    "tasks": [
+      "object detection",
+      "instance segmentation"
+    ],
+    "description": "A family of real-time YOLO checkpoints for image detection and segmentation. Use a small detection variant for camera streams and conveyor inspection prototypes.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Ultralytics/YOLOv8",
+    "min_vram_gb": 1,
+    "license": "AGPL-3.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.6929,
+    "cpu_friendly": true,
+    "use_cases": [
+      "edge camera",
+      "factory"
+    ],
+    "tags": [
+      "edge camera",
+      "factory",
+      "bounding boxes",
+      "visual inspection"
+    ],
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d",
+    "gated": false,
+    "hardware_note": "Estimate uses YOLOv8n at modest image resolution. Larger YOLOv8 variants need more memory.",
+    "download_files": [
+      "yolov8n.pt"
+    ]
+  },
+  {
+    "id": "facebook/sam2.1-hiera-tiny",
+    "name": "SAM 2.1 Hiera Tiny",
+    "sector": "Computer Vision",
+    "tasks": [
+      "promptable segmentation",
+      "video object tracking"
+    ],
+    "description": "A small SAM 2.1 model for segmenting objects from visual prompts. Use it to label objects in images or propagate masks across video frames.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/facebook/sam2.1-hiera-tiny",
+    "min_vram_gb": 3,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7458,
+    "cpu_friendly": false,
+    "use_cases": [
+      "point prompts",
+      "masks"
+    ],
+    "tags": [
+      "point prompts",
+      "masks",
+      "annotation"
+    ],
+    "revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "PaddlePaddle/PP-OCRv5_mobile_rec",
+    "name": "PaddleOCR PP OCRv5 Mobile Recognition",
+    "sector": "Computer Vision",
+    "tasks": [
+      "OCR",
+      "text recognition"
+    ],
+    "description": "A mobile text recognition checkpoint in the PaddleOCR family. Use it to transcribe text crops from scanned pages, product labels, or signs.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PaddlePaddle"
+    ],
+    "popularity_score": 0.6598,
+    "cpu_friendly": true,
+    "use_cases": [
+      "read part numbers",
+      "document text"
+    ],
+    "tags": [
+      "read part numbers",
+      "document text",
+      "scene text",
+      "multilingual"
+    ],
+    "revision": "682f20538d8c086cb2128e5cfac775e6c4904e85",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "facebook/detr-resnet-50",
+    "name": "DETR ResNet 50",
+    "sector": "Computer Vision",
+    "tasks": [
+      "object detection"
+    ],
+    "description": "A transformer detector with a ResNet backbone that returns boxes and classes. Use it as a baseline for detecting common objects in photos.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/facebook/detr-resnet-50",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7167,
+    "cpu_friendly": true,
+    "use_cases": [
+      "bounding boxes",
+      "COCO"
+    ],
+    "tags": [
+      "bounding boxes",
+      "COCO",
+      "visual inspection"
+    ],
+    "revision": "1d5f47bd3bdd2c4bbfa585418ffe6da5028b4c0b",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "hustvl/yolos-tiny",
+    "name": "YOLOS Tiny",
+    "sector": "Computer Vision",
+    "tasks": [
+      "object detection"
+    ],
+    "description": "A tiny transformer detector trained on COCO. Use it for low resource experiments that need boxes for everyday objects.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/hustvl/yolos-tiny",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7149,
+    "cpu_friendly": true,
+    "use_cases": [
+      "bounding boxes",
+      "edge camera"
+    ],
+    "tags": [
+      "bounding boxes",
+      "edge camera",
+      "real-time"
+    ],
+    "revision": "95a90f3c189fbfca3bcfc6d7315b9e84d95dc2de",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "facebook/dinov2-small",
+    "name": "DINOv2 Small",
+    "sector": "Computer Vision",
+    "tasks": [
+      "image embeddings",
+      "image similarity"
+    ],
+    "description": "A self-supervised vision encoder for extracting reusable image features. Use it for image similarity and visual classification prototypes.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/facebook/dinov2-small",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.9045,
+    "cpu_friendly": true,
+    "use_cases": [
+      "visual features",
+      "image retrieval"
+    ],
+    "tags": [
+      "visual features",
+      "image retrieval",
+      "nearest neighbors"
+    ],
+    "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "PaddlePaddle/PP-OCRv5_server_rec",
+    "name": "PaddleOCR PP OCRv5 Server Recognition",
+    "sector": "Computer Vision",
+    "tasks": [
+      "OCR",
+      "text recognition"
+    ],
+    "description": "A server-oriented recognition checkpoint in the PaddleOCR family. Use it to transcribe multilingual text crops from scanned forms, labels, and signs.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_server_rec",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "PaddlePaddle"
+    ],
+    "popularity_score": 0.74,
+    "cpu_friendly": false,
+    "use_cases": [
+      "document text",
+      "part numbers"
+    ],
+    "tags": [
+      "document text",
+      "part numbers",
+      "receipt",
+      "scanned pages"
+    ],
+    "revision": "b26c3587fda8da3c8ec0ce357214b4d661ff1558",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+    "name": "PaddleOCR English Mobile Recognition",
+    "sector": "Computer Vision",
+    "tasks": [
+      "OCR",
+      "text recognition"
+    ],
+    "description": "An English text recognition checkpoint optimized for mobile use. Use it on cropped words or lines from labels and scanned pages.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PaddlePaddle"
+    ],
+    "popularity_score": 0.7616,
+    "cpu_friendly": true,
+    "use_cases": [
+      "English",
+      "product labels"
+    ],
+    "tags": [
+      "English",
+      "product labels",
+      "part numbers",
+      "document text"
+    ],
+    "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "stepfun-ai/GOT-OCR2_0",
+    "name": "GOT OCR 2.0",
+    "sector": "Computer Vision",
+    "tasks": [
+      "OCR",
+      "document understanding"
+    ],
+    "description": "An OCR model for reading text, formulas, and structured content from images. Use it to extract text from scanned pages or selected regions.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/stepfun-ai/GOT-OCR2_0",
+    "min_vram_gb": 3,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7024,
+    "cpu_friendly": false,
+    "use_cases": [
+      "document text",
+      "formulas"
+    ],
+    "tags": [
+      "document text",
+      "formulas",
+      "read text",
+      "scanned pages"
+    ],
+    "revision": "979938bf89ccdc949c0131ddd3841e24578a4742",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "microsoft/Florence-2-base-ft",
+    "name": "Florence 2 Base Fine-tuned",
+    "sector": "Computer Vision",
+    "tasks": [
+      "OCR",
+      "object detection",
+      "image captioning"
+    ],
+    "description": "A prompt-driven vision checkpoint for captions, boxes, and OCR. Use the corresponding task prompts to read text or find objects in images.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/microsoft/Florence-2-base-ft",
+    "min_vram_gb": 2,
+    "license": "MIT",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7242,
+    "cpu_friendly": false,
+    "use_cases": [
+      "scene text",
+      "document text"
+    ],
+    "tags": [
+      "scene text",
+      "document text",
+      "visual inspection"
+    ],
+    "revision": "f6c1a25888ffc1d945ee8a1a77ac833c7303d46e",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "PaddlePaddle/PP-OCRv5_mobile_det",
+    "name": "PaddleOCR PP OCRv5 Mobile Detection",
+    "sector": "Computer Vision",
+    "tasks": [
+      "text detection"
+    ],
+    "description": "A mobile detector for locating text regions in images. Pair its predicted boxes with an OCR recognition model to read the detected words.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PaddlePaddle"
+    ],
+    "popularity_score": 0.7054,
+    "cpu_friendly": true,
+    "use_cases": [
+      "text boxes",
+      "scene text"
+    ],
+    "tags": [
+      "text boxes",
+      "scene text",
+      "document layout"
+    ],
+    "revision": "0d63e78e2b680928f6b1747d76a08db6e645efb7",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "openai/whisper-tiny",
+    "name": "Whisper Tiny",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition",
+      "speech translation"
+    ],
+    "description": "A compact multilingual speech model for transcription and translation. Use it for short recordings on CPU or low resource devices.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/openai/whisper-tiny",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8429,
+    "cpu_friendly": true,
+    "use_cases": [
+      "audio to text",
+      "meeting recordings"
+    ],
+    "tags": [
+      "audio to text",
+      "meeting recordings",
+      "offline",
+      "voice assistant"
+    ],
+    "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "openai/whisper-base",
+    "name": "Whisper Base",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition",
+      "speech translation"
+    ],
+    "description": "A multilingual automatic speech recognition model with translation support. Use it to transcribe speech from recorded meetings, calls, and interviews.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/openai/whisper-base",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.9547,
+    "cpu_friendly": true,
+    "use_cases": [
+      "audio to text",
+      "meeting recordings"
+    ],
+    "tags": [
+      "audio to text",
+      "meeting recordings",
+      "captions"
+    ],
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "openai/whisper-small",
+    "name": "Whisper Small",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition",
+      "speech translation"
+    ],
+    "description": "A multilingual speech recognition checkpoint larger than Whisper Base. Use it for recorded speech transcription and subtitle generation.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/openai/whisper-small",
+    "min_vram_gb": 3,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.974,
+    "cpu_friendly": false,
+    "use_cases": [
+      "audio to text",
+      "meeting recordings"
+    ],
+    "tags": [
+      "audio to text",
+      "meeting recordings",
+      "multilingual",
+      "captions"
+    ],
+    "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "facebook/wav2vec2-base-960h",
+    "name": "Wav2Vec2 Base 960h",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition"
+    ],
+    "description": "An English speech recognition model fine-tuned on LibriSpeech. Use it for an English audio-to-text baseline on clean speech.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/facebook/wav2vec2-base-960h",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8722,
+    "cpu_friendly": true,
+    "use_cases": [
+      "transcription",
+      "meeting recordings"
+    ],
+    "tags": [
+      "transcription",
+      "meeting recordings",
+      "speech to text"
+    ],
+    "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "hexgrad/Kokoro-82M",
+    "name": "Kokoro 82M",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "text to speech"
+    ],
+    "description": "A lightweight text-to-speech model with multiple voice assets. Use it to generate spoken responses and narration locally.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 1,
+    "cpu_friendly": true,
+    "use_cases": [
+      "voice assistant",
+      "speech synthesis"
+    ],
+    "tags": [
+      "voice assistant",
+      "speech synthesis",
+      "TTS",
+      "offline"
+    ],
+    "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "facebook/mms-tts-eng",
+    "name": "MMS TTS English",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "text to speech"
+    ],
+    "description": "An English text-to-speech checkpoint from Meta's MMS family. Use it to synthesize spoken English from text under its release terms.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/facebook/mms-tts-eng",
+    "min_vram_gb": 1,
+    "license": "CC-BY-NC-4.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.6712,
+    "cpu_friendly": true,
+    "use_cases": [
+      "speech synthesis",
+      "TTS"
+    ],
+    "tags": [
+      "speech synthesis",
+      "TTS",
+      "narration"
+    ],
+    "revision": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "pyannote/speaker-diarization-3.1",
+    "name": "Pyannote Speaker Diarization 3.1",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speaker diarization"
+    ],
+    "description": "A pipeline that labels who spoke when in audio. Use it to add speaker turns to transcripts from meetings and interviews.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+    "min_vram_gb": 3,
+    "license": "MIT",
+    "formats": [
+      "Pipeline config"
+    ],
+    "popularity_score": 0.9582,
+    "cpu_friendly": false,
+    "use_cases": [
+      "speaker labels",
+      "meeting recordings"
+    ],
+    "tags": [
+      "speaker labels",
+      "meeting recordings",
+      "segmentation"
+    ],
+    "revision": "84fd25912480287da0247647c3d2b4853cb3ee5d",
+    "gated": true,
+    "hardware_note": "This pipeline also loads separately hosted components. Review their access terms on the model card."
+  },
+  {
+    "id": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "name": "Audio Spectrogram Transformer",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "audio classification",
+      "sound event recognition"
+    ],
+    "description": "A transformer trained to recognize AudioSet sound categories. Use it to tag environmental sounds and classify audio clips.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593",
+    "min_vram_gb": 2,
+    "license": "BSD-3-Clause",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8995,
+    "cpu_friendly": false,
+    "use_cases": [
+      "audio tagging",
+      "environmental sound"
+    ],
+    "tags": [
+      "audio tagging",
+      "environmental sound",
+      "audio events"
+    ],
+    "revision": "f826b80d28226b62986cc218e5cec390b1096902",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "ggerganov/whisper.cpp",
+    "name": "Whisper.cpp Tiny English",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition"
+    ],
+    "description": "A repository of Whisper checkpoints packaged for the whisper.cpp runtime. Use the tiny English checkpoint for lightweight offline transcription.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/ggerganov/whisper.cpp",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "GGML"
+    ],
+    "popularity_score": 0.0,
+    "cpu_friendly": true,
+    "use_cases": [
+      "GGML",
+      "offline"
+    ],
+    "tags": [
+      "GGML",
+      "offline",
+      "audio to text",
+      "meeting recordings"
+    ],
+    "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision.",
+    "download_files": [
+      "ggml-tiny.en.bin"
+    ]
+  },
+  {
+    "id": "black-forest-labs/FLUX.1-schnell",
+    "name": "FLUX.1 schnell",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "text to image"
+    ],
+    "description": "A text-conditioned image generation model optimized for few denoising steps. Use it to generate images from natural-language prompts.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+    "min_vram_gb": 28,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7732,
+    "cpu_friendly": false,
+    "use_cases": [
+      "image synthesis",
+      "diffusion"
+    ],
+    "tags": [
+      "image synthesis",
+      "diffusion",
+      "prompt to image"
+    ],
+    "revision": "169573f54945f633efbe126a40a5676b4228363c",
+    "gated": true,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "stabilityai/sdxl-turbo",
+    "name": "SDXL Turbo",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "text to image"
+    ],
+    "description": "A distilled SDXL model optimized for low-step image generation. Use it for fast image drafts from prompts.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo",
+    "min_vram_gb": 10,
+    "license": "Stability AI Non-Commercial Research Community License",
+    "formats": [
+      "ONNX",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8163,
+    "cpu_friendly": false,
+    "use_cases": [
+      "image synthesis",
+      "diffusion"
+    ],
+    "tags": [
+      "image synthesis",
+      "diffusion",
+      "design draft"
+    ],
+    "revision": "71153311d3dbb46851df1931d3ca6e939de83304",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "segmind/tiny-sd",
+    "name": "Tiny Stable Diffusion",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "text to image"
+    ],
+    "description": "A smaller Stable Diffusion checkpoint for prompt-driven image generation. Use it to experiment with image synthesis on limited hardware.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/segmind/tiny-sd",
+    "min_vram_gb": 5,
+    "license": "CreativeML Open RAIL-M",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.5844,
+    "cpu_friendly": false,
+    "use_cases": [
+      "image synthesis",
+      "diffusion"
+    ],
+    "tags": [
+      "image synthesis",
+      "diffusion",
+      "graphics"
+    ],
+    "revision": "cad0bd7495fa6c4bcca01b19a723dc91627fe84f",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "stabilityai/TripoSR",
+    "name": "TripoSR",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "image to 3D",
+      "mesh reconstruction"
+    ],
+    "description": "A single-image 3D reconstruction model that estimates object geometry. Use it to produce mesh drafts from object photos.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/stabilityai/TripoSR",
+    "min_vram_gb": 6,
+    "license": "MIT",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.8247,
+    "cpu_friendly": false,
+    "use_cases": [
+      "3D mesh",
+      "single image"
+    ],
+    "tags": [
+      "3D mesh",
+      "single image",
+      "asset creation"
+    ],
+    "revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "TencentARC/InstantMesh",
+    "name": "InstantMesh",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "image to 3D",
+      "mesh reconstruction"
+    ],
+    "description": "A feed-forward mesh reconstruction model that starts from a single object image. Use it to prototype 3D assets and texture reconstruction.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/TencentARC/InstantMesh",
+    "min_vram_gb": 12,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.7206,
+    "cpu_friendly": false,
+    "use_cases": [
+      "3D mesh",
+      "object photo"
+    ],
+    "tags": [
+      "3D mesh",
+      "object photo",
+      "asset creation"
+    ],
+    "revision": "b785b4ecfb6636ef34a08c748f96f6a5686244d0",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "cerspense/zeroscope_v2_576w",
+    "name": "Zeroscope v2 576w",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "text to video"
+    ],
+    "description": "A diffusion model for generating short video clips from text. Use it for low-resolution motion and scene drafts.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/cerspense/zeroscope_v2_576w",
+    "min_vram_gb": 10,
+    "license": "CC-BY-NC-4.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.5009,
+    "cpu_friendly": false,
+    "use_cases": [
+      "video generation",
+      "animation"
+    ],
+    "tags": [
+      "video generation",
+      "animation",
+      "diffusion"
+    ],
+    "revision": "6963642a64dbefa93663d1ecebb4ceda2d9ecb28",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "stabilityai/stable-video-diffusion-img2vid-xt",
+    "name": "Stable Video Diffusion XT",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "image to video"
+    ],
+    "description": "A video diffusion checkpoint conditioned on a starting still image. Use it to create short clips from reference images.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt",
+    "min_vram_gb": 20,
+    "license": "Stable Video Diffusion Community License",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.6997,
+    "cpu_friendly": false,
+    "use_cases": [
+      "animate photo",
+      "visual motion"
+    ],
+    "tags": [
+      "animate photo",
+      "visual motion",
+      "diffusion"
+    ],
+    "revision": "9e43909513c6714f1bc78bcb44d96e733cd242aa",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "openvla/openvla-7b",
+    "name": "OpenVLA 7B",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "vision language action",
+      "robot manipulation"
+    ],
+    "description": "A vision-language-action model trained on robot trajectories. Use it to study language-conditioned manipulation in a compatible robot or simulation setup.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/openvla/openvla-7b",
+    "min_vram_gb": 20,
+    "license": "MIT",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.676,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot arm",
+      "manipulation"
+    ],
+    "tags": [
+      "robot arm",
+      "manipulation",
+      "action prediction"
+    ],
+    "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "lerobot/act_aloha_sim_transfer_cube_human",
+    "name": "LeRobot ACT ALOHA Transfer Cube",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "imitation learning",
+      "robot manipulation"
+    ],
+    "description": "An action chunking transformer checkpoint for the simulated ALOHA cube transfer task. Use it to reproduce a pick-and-transfer benchmark.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/lerobot/act_aloha_sim_transfer_cube_human",
+    "min_vram_gb": 4,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.5893,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot arm",
+      "simulation"
+    ],
+    "tags": [
+      "robot arm",
+      "simulation",
+      "action chunking",
+      "pick and place"
+    ],
+    "revision": "27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "lerobot/diffusion_pusht",
+    "name": "LeRobot Diffusion PushT",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "imitation learning",
+      "robot manipulation"
+    ],
+    "description": "A diffusion policy checkpoint trained on the PushT benchmark. Use it to evaluate learned pushing behavior in simulation.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/lerobot/diffusion_pusht",
+    "min_vram_gb": 4,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.5364,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot policy",
+      "control"
+    ],
+    "tags": [
+      "robot policy",
+      "control",
+      "simulation",
+      "pushing"
+    ],
+    "revision": "046fc281b07dcb97b191aaf3d48b457347f3dabe",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "lerobot/pi0_base",
+    "name": "LeRobot Ï€0 Base",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "vision language action",
+      "robot manipulation"
+    ],
+    "description": "A base Ï€0 policy checkpoint packaged for LeRobot. Use it as a starting point for adapting a robot manipulation policy.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/lerobot/pi0_base",
+    "min_vram_gb": 10,
+    "license": "Gemma Terms of Use",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.5388,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot arm",
+      "control"
+    ],
+    "tags": [
+      "robot arm",
+      "control",
+      "fine tuning",
+      "action prediction"
+    ],
+    "revision": "6e245399ad403ccf02b8112b73cfdc2633068f38",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "lerobot/smolvla_base",
+    "name": "SmolVLA Base",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "vision language action",
+      "robot manipulation"
+    ],
+    "description": "A compact vision-language-action model packaged for LeRobot. Use it to explore relatively small robot policy checkpoints and downstream adaptation.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/lerobot/smolvla_base",
+    "min_vram_gb": 6,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.6892,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot arm",
+      "control"
+    ],
+    "tags": [
+      "robot arm",
+      "control",
+      "action prediction"
+    ],
+    "revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "lerobot/act_aloha_sim_insertion_human",
+    "name": "LeRobot ACT ALOHA Insertion",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "imitation learning",
+      "robot manipulation"
+    ],
+    "description": "An action chunking policy trained for simulated ALOHA insertion. Use it to compare imitation learning models on a simple simulation task.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/lerobot/act_aloha_sim_insertion_human",
+    "min_vram_gb": 4,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.454,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot arm",
+      "simulation"
+    ],
+    "tags": [
+      "robot arm",
+      "simulation",
+      "action chunking"
+    ],
+    "revision": "e133f1d5f02dac41ee9611fe089b46948aabb23f",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "lerobot/pi05_base",
+    "name": "LeRobot Ï€0.5 Base",
+    "sector": "Robotics & Embodied AI",
+    "tasks": [
+      "vision language action",
+      "robot manipulation"
+    ],
+    "description": "A Ï€0.5 policy checkpoint packaged for LeRobot. Use it as a base for robotics manipulation research in supported setups.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/lerobot/pi05_base",
+    "min_vram_gb": 10,
+    "license": "Gemma Terms of Use",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.6215,
+    "cpu_friendly": false,
+    "use_cases": [
+      "robot arm",
+      "control"
+    ],
+    "tags": [
+      "robot arm",
+      "control",
+      "policy adaptation"
+    ],
+    "revision": "22c30e5b34f9e7ab738b1b34fc2fc5ecfe2d28f0",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "biohub/esm2_t6_8M_UR50D",
+    "name": "ESM-2 8M",
+    "sector": "Science & Bio",
+    "tasks": [
+      "protein embeddings",
+      "protein annotation"
+    ],
+    "description": "A small protein language model for representing amino acid sequences. Use its embeddings to group and annotate existing protein records.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/biohub/esm2_t6_8M_UR50D",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7859,
+    "cpu_friendly": true,
+    "use_cases": [
+      "protein sequence",
+      "representation"
+    ],
+    "tags": [
+      "protein sequence",
+      "representation",
+      "clustering"
+    ],
+    "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "biohub/esm2_t12_35M_UR50D",
+    "name": "ESM-2 35M",
+    "sector": "Science & Bio",
+    "tasks": [
+      "protein embeddings",
+      "protein annotation"
+    ],
+    "description": "An ESM-2 checkpoint that produces representations for protein sequences. Use it for comparison and classification of existing protein entries.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/biohub/esm2_t12_35M_UR50D",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7439,
+    "cpu_friendly": true,
+    "use_cases": [
+      "protein sequence",
+      "representation"
+    ],
+    "tags": [
+      "protein sequence",
+      "representation",
+      "clustering"
+    ],
+    "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "allenai/specter2_base",
+    "name": "SPECTER2 Base",
+    "sector": "Science & Bio",
+    "tasks": [
+      "scientific document retrieval",
+      "scientific text embeddings"
+    ],
+    "description": "A citation-informed encoder for scientific paper representations. Use it with the appropriate adapter to compare or retrieve papers by title and abstract.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/allenai/specter2_base",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.854,
+    "cpu_friendly": true,
+    "use_cases": [
+      "scientific literature",
+      "research papers"
+    ],
+    "tags": [
+      "scientific literature",
+      "research papers",
+      "citation search"
+    ],
+    "revision": "3447645e1def9117997203454fa4495937bfbd83",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "name": "BiomedBERT Base",
+    "sector": "Science & Bio",
+    "tasks": [
+      "scientific text embeddings",
+      "biomedical NLP"
+    ],
+    "description": "A BERT encoder pretrained from scratch on biomedical text. Use it to classify research documents or build a biomedical indexing baseline.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.7995,
+    "cpu_friendly": true,
+    "use_cases": [
+      "PubMed",
+      "scientific literature"
+    ],
+    "tags": [
+      "PubMed",
+      "scientific literature",
+      "document classification"
+    ],
+    "revision": "e1354b7a3a09615f6aba48dfad4b7a613eef7062",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "amazon/chronos-t5-tiny",
+    "name": "Chronos T5 Tiny",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "time series forecasting"
+    ],
+    "description": "A small Chronos forecasting checkpoint that models discretized time-series values. Use it for forecasting experiments on CPU.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/amazon/chronos-t5-tiny",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7812,
+    "cpu_friendly": true,
+    "use_cases": [
+      "sales prediction",
+      "demand forecast"
+    ],
+    "tags": [
+      "sales prediction",
+      "demand forecast",
+      "trend",
+      "temporal"
+    ],
+    "revision": "66d386d445a0bec4ac959388767900d8157f72f7",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "amazon/chronos-bolt-small",
+    "name": "Chronos Bolt Small",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "time series forecasting"
+    ],
+    "description": "A direct multi-step forecasting checkpoint from the Chronos Bolt family. Use it to generate quantile forecasts for business or sensor data.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/amazon/chronos-bolt-small",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8547,
+    "cpu_friendly": true,
+    "use_cases": [
+      "demand forecast",
+      "sales prediction"
+    ],
+    "tags": [
+      "demand forecast",
+      "sales prediction",
+      "sensor trends"
+    ],
+    "revision": "a910a04544e1ca518777f0ebc30f0ca2a0ea08bb",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "google/timesfm-2.0-500m-pytorch",
+    "name": "TimesFM 2.0 500M",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "time series forecasting"
+    ],
+    "description": "A foundation model for zero-shot time-series forecasting. Use it to forecast recurring metrics and benchmark against classical baselines.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/google/timesfm-2.0-500m-pytorch",
+    "min_vram_gb": 4,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.5987,
+    "cpu_friendly": false,
+    "use_cases": [
+      "PyTorch",
+      "demand forecast"
+    ],
+    "tags": [
+      "PyTorch",
+      "demand forecast",
+      "trends",
+      "temporal"
+    ],
+    "revision": "dc2443792ce5516872b89b37cf1bc058c3bf0c10",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "Salesforce/moirai-1.1-R-small",
+    "name": "Moirai 1.1 R Small",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "time series forecasting"
+    ],
+    "description": "A universal forecasting transformer for diverse time-series datasets. Use it for probabilistic forecasts across varying frequencies.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Salesforce/moirai-1.1-R-small",
+    "min_vram_gb": 2,
+    "license": "CC-BY-NC-4.0",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.671,
+    "cpu_friendly": false,
+    "use_cases": [
+      "sales prediction",
+      "demand forecast"
+    ],
+    "tags": [
+      "sales prediction",
+      "demand forecast",
+      "sensor data"
+    ],
+    "revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "AutonLab/MOMENT-1-small",
+    "name": "MOMENT 1 Small",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "time series forecasting",
+      "time series anomaly detection"
+    ],
+    "description": "A time-series encoder suited to downstream tasks beyond forecasting. Use it to study anomaly detection, imputation, and temporal representations.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/AutonLab/MOMENT-1-small",
+    "min_vram_gb": 2,
+    "license": "MIT",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.6224,
+    "cpu_friendly": false,
+    "use_cases": [
+      "sensor anomalies",
+      "missing values"
+    ],
+    "tags": [
+      "sensor anomalies",
+      "missing values",
+      "temporal embedding"
+    ],
+    "revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "Prior-Labs/TabPFN-v2-clf",
+    "name": "TabPFN v2 Classifier",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "tabular classification"
+    ],
+    "description": "A pretrained model for classification on structured tables. Use it on small datasets with labeled rows and mixed features.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Prior-Labs/TabPFN-v2-clf",
+    "min_vram_gb": 8,
+    "license": "Prior Labs License Version 1.1",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.6467,
+    "cpu_friendly": false,
+    "use_cases": [
+      "spreadsheet",
+      "CSV"
+    ],
+    "tags": [
+      "spreadsheet",
+      "CSV",
+      "structured data",
+      "rows"
+    ],
+    "revision": "275f19d2add9c2c0de38f9ebaded3856599fa2e7",
+    "gated": false,
+    "hardware_note": "Estimate varies with dataset size and ensemble settings. Select a matching checkpoint in the TabPFN runtime."
+  },
+  {
+    "id": "Prior-Labs/TabPFN-v2-reg",
+    "name": "TabPFN v2 Regressor",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "tabular regression"
+    ],
+    "description": "A pretrained model for predicting continuous targets from table columns. Use it to benchmark regression on small tabular datasets.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/Prior-Labs/TabPFN-v2-reg",
+    "min_vram_gb": 8,
+    "license": "Prior Labs License Version 1.1",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.6496,
+    "cpu_friendly": false,
+    "use_cases": [
+      "spreadsheet",
+      "CSV"
+    ],
+    "tags": [
+      "spreadsheet",
+      "CSV",
+      "structured data",
+      "numeric prediction"
+    ],
+    "revision": "02a44705ff7790b50cded404bc59adb94da456a1",
+    "gated": false,
+    "hardware_note": "Estimate varies with dataset size and ensemble settings. Select a matching checkpoint in the TabPFN runtime."
+  },
+  {
+    "id": "sentence-transformers/all-MiniLM-L6-v2",
+    "name": "All MiniLM L6 v2",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings",
+      "semantic search"
+    ],
+    "description": "A small sentence encoder that maps text into 384-dimensional vectors. Use it for semantic search, clustering, and duplicate detection on CPU.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 1,
+    "cpu_friendly": true,
+    "use_cases": [
+      "vector search",
+      "NLP"
+    ],
+    "tags": [
+      "vector search",
+      "NLP",
+      "similarity",
+      "RAG"
+    ],
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "BAAI/bge-small-en-v1.5",
+    "name": "BGE Small English 1.5",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings",
+      "semantic search"
+    ],
+    "description": "A lightweight English text embedding model for retrieval. Use it to index passages and match short natural-language queries.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 1,
+    "cpu_friendly": true,
+    "use_cases": [
+      "vector search",
+      "document retrieval"
+    ],
+    "tags": [
+      "vector search",
+      "document retrieval",
+      "RAG"
+    ],
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "BAAI/bge-m3",
+    "name": "BGE M3",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings",
+      "semantic search"
+    ],
+    "description": "A multilingual embedding model that supports dense, sparse, and multi-vector retrieval. Use it for multilingual document search and retrieval pipelines.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/BAAI/bge-m3",
+    "min_vram_gb": 5,
+    "license": "MIT",
+    "formats": [
+      "ONNX",
+      "PyTorch"
+    ],
+    "popularity_score": 1,
+    "cpu_friendly": false,
+    "use_cases": [
+      "multilingual",
+      "vector search"
+    ],
+    "tags": [
+      "multilingual",
+      "vector search",
+      "long context",
+      "RAG"
+    ],
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "gated": false,
+    "hardware_note": "Approximate memory for a single input at reduced precision. Batch size, context, and input resolution affect memory."
+  },
+  {
+    "id": "intfloat/e5-small-v2",
+    "name": "E5 Small v2",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings",
+      "semantic search"
+    ],
+    "description": "A compact English encoder for query and passage embeddings. Use it to build CPU search indexes and match questions with documents.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/intfloat/e5-small-v2",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8286,
+    "cpu_friendly": true,
+    "use_cases": [
+      "document retrieval",
+      "vector search"
+    ],
+    "tags": [
+      "document retrieval",
+      "vector search",
+      "RAG"
+    ],
+    "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "intfloat/multilingual-e5-small",
+    "name": "Multilingual E5 Small",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings",
+      "semantic search"
+    ],
+    "description": "A small multilingual encoder trained for information retrieval. Use it when queries and documents can use different languages.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/intfloat/multilingual-e5-small",
+    "min_vram_gb": 1,
+    "license": "MIT",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.998,
+    "cpu_friendly": true,
+    "use_cases": [
+      "cross-language retrieval",
+      "vector search"
+    ],
+    "tags": [
+      "cross-language retrieval",
+      "vector search",
+      "RAG"
+    ],
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "BAAI/bge-reranker-base",
+    "name": "BGE Reranker Base",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "document reranking"
+    ],
+    "description": "A cross encoder that scores a query and passage together for relevance. Use it after retrieval to reorder search results.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/BAAI/bge-reranker-base",
+    "min_vram_gb": 2,
+    "license": "MIT",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.8603,
+    "cpu_friendly": false,
+    "use_cases": [
+      "cross encoder",
+      "retrieval ranking"
+    ],
+    "tags": [
+      "cross encoder",
+      "retrieval ranking",
+      "RAG"
+    ],
+    "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "name": "MS MARCO MiniLM L6 v2",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "document reranking"
+    ],
+    "description": "A compact query-passage cross encoder trained on MS MARCO. Use it to rerank a limited set of passages on CPU.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+    "min_vram_gb": 1,
+    "license": "Apache-2.0",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 1,
+    "cpu_friendly": true,
+    "use_cases": [
+      "cross encoder",
+      "retrieval ranking"
+    ],
+    "tags": [
+      "cross encoder",
+      "retrieval ranking",
+      "RAG"
+    ],
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "jinaai/jina-embeddings-v2-base-en",
+    "name": "Jina Embeddings v2 Base English",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings",
+      "semantic search"
+    ],
+    "description": "An English embedding model supporting longer inputs than many sentence encoders. Use it to represent longer passages for document search.",
+    "hub": "Hugging Face",
+    "url": "https://huggingface.co/jinaai/jina-embeddings-v2-base-en",
+    "min_vram_gb": 2,
+    "license": "Apache-2.0",
+    "formats": [
+      "ONNX",
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.7719,
+    "cpu_friendly": false,
+    "use_cases": [
+      "long documents",
+      "vector search"
+    ],
+    "tags": [
+      "long documents",
+      "vector search",
+      "RAG"
+    ],
+    "revision": "322d4d7e2f35e84137961a65af894fda0385eb7a",
+    "gated": false,
+    "hardware_note": "Approximate memory for a small input and batch size of 1. Exact use depends on runtime and precision."
+  },
+  {
+    "id": "ollama/llama3.2",
+    "name": "Llama 3.2 (Ollama)",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "summarization"
+    ],
+    "description": "Quantized 1B/3B Llama 3.2 release in Ollama Library for fast one-command offline chat on laptops and edge CPUs.",
+    "hub": "Ollama Library",
+    "url": "https://ollama.com/library/llama3.2",
+    "min_vram_gb": 2.0,
+    "license": "Llama 3.2 Community License",
+    "formats": [
+      "GGUF"
+    ],
+    "popularity_score": 0.94,
+    "cpu_friendly": true,
+    "use_cases": [
+      "offline assistant",
+      "local chat",
+      "laptop llm"
+    ],
+    "tags": [
+      "ollama",
+      "gguf",
+      "quantized",
+      "local",
+      "llama"
+    ],
+    "hardware_note": "~2 GB RAM/VRAM at Q4_K_M quantization via Ollama.",
+    "quickstart_cmd": "ollama run llama3.2"
+  },
+  {
+    "id": "ollama/qwen2.5-coder",
+    "name": "Qwen 2.5 Coder (Ollama)",
+    "sector": "Code",
+    "tasks": [
+      "code generation",
+      "code completion"
+    ],
+    "description": "Quantized Qwen 2.5 Coder packaged in Ollama Library for local IDE autocomplete and Python/TypeScript generation.",
+    "hub": "Ollama Library",
+    "url": "https://ollama.com/library/qwen2.5-coder",
+    "min_vram_gb": 4.0,
+    "license": "Apache-2.0",
+    "formats": [
+      "GGUF"
+    ],
+    "popularity_score": 0.92,
+    "cpu_friendly": true,
+    "use_cases": [
+      "local coding assistant",
+      "ide autocomplete",
+      "offline code generation"
+    ],
+    "tags": [
+      "ollama",
+      "gguf",
+      "code",
+      "qwen",
+      "quantized"
+    ],
+    "hardware_note": "~4.7 GB RAM/VRAM for 7B Q4_K_M in Ollama; 1.5B runs under 2 GB.",
+    "quickstart_cmd": "ollama run qwen2.5-coder"
+  },
+  {
+    "id": "ollama/nomic-embed-text",
+    "name": "Nomic Embed Text (Ollama)",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings"
+    ],
+    "description": "High-throughput 8192-context text embedding model in Ollama Library for local RAG pipelines and vector search.",
+    "hub": "Ollama Library",
+    "url": "https://ollama.com/library/nomic-embed-text",
+    "min_vram_gb": 0.5,
+    "license": "Apache-2.0",
+    "formats": [
+      "GGUF"
+    ],
+    "popularity_score": 0.89,
+    "cpu_friendly": true,
+    "use_cases": [
+      "local rag",
+      "semantic search",
+      "document embeddings"
+    ],
+    "tags": [
+      "ollama",
+      "embeddings",
+      "rag",
+      "gguf",
+      "cpu"
+    ],
+    "hardware_note": "<1 GB RAM on CPU via Ollama embeddings API.",
+    "quickstart_cmd": "ollama pull nomic-embed-text"
+  },
+  {
+    "id": "google/gemma-2",
+    "name": "Gemma 2 (Kaggle Models)",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "chat",
+      "math reasoning"
+    ],
+    "description": "Official Google Gemma 2 weights hosted on Kaggle Models across 2B, 9B, and 27B sizes with Keras, PyTorch, and JAX variants.",
+    "hub": "Kaggle Models",
+    "url": "https://www.kaggle.com/models/google/gemma-2",
+    "min_vram_gb": 5.0,
+    "license": "Gemma Terms of Use",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.91,
+    "cpu_friendly": true,
+    "use_cases": [
+      "text generation",
+      "reasoning",
+      "summarization"
+    ],
+    "tags": [
+      "kaggle",
+      "google",
+      "gemma",
+      "llm"
+    ],
+    "hardware_note": "2B FP16 needs ~5 GB VRAM; 2B INT4 runs on CPU/laptop.",
+    "quickstart_cmd": "kagglehub.model_download('google/gemma-2/pyTorch/gemma-2-2b-it')"
+  },
+  {
+    "id": "google/yamnet",
+    "name": "YAMNet Audio Classifier (Kaggle)",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "audio classification"
+    ],
+    "description": "Pre-trained AudioSet event classifier from Google / TensorFlow Hub on Kaggle Models predicting 521 audio classes.",
+    "hub": "Kaggle Models",
+    "url": "https://www.kaggle.com/models/google/yamnet",
+    "min_vram_gb": 0.2,
+    "license": "Apache-2.0",
+    "formats": [
+      "ONNX",
+      "PyTorch"
+    ],
+    "popularity_score": 0.82,
+    "cpu_friendly": true,
+    "use_cases": [
+      "sound event detection",
+      "acoustic monitoring",
+      "audio tagging"
+    ],
+    "tags": [
+      "kaggle",
+      "tfhub",
+      "audio",
+      "classification",
+      "edge"
+    ],
+    "hardware_note": "<200 MB RAM on CPU; suitable for edge and mobile devices.",
+    "quickstart_cmd": "kagglehub.model_download('google/yamnet/tensorFlow2/yamnet')"
+  },
+  {
+    "id": "nvidia/monai-brats-mri-segmentation",
+    "name": "MONAI BraTS MRI Segmentation (NGC)",
+    "sector": "Science & Bio",
+    "tasks": [
+      "semantic segmentation"
+    ],
+    "description": "NVIDIA NGC enterprise healthcare bundle using MONAI SegResNet for 3D brain tumor segmentation in multi-modal MRI scans.",
+    "hub": "NVIDIA NGC",
+    "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/monai/models/brats_mri_segmentation",
+    "min_vram_gb": 6.0,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.84,
+    "cpu_friendly": false,
+    "use_cases": [
+      "medical imaging",
+      "mri segmentation",
+      "healthcare radiology"
+    ],
+    "tags": [
+      "ngc",
+      "nvidia",
+      "monai",
+      "medical",
+      "healthcare",
+      "mri"
+    ],
+    "hardware_note": "~6 GB VRAM in FP16 with MONAI sliding-window inference.",
+    "quickstart_cmd": "ngc registry model download-version nvidia/monai/brats_mri_segmentation"
+  },
+  {
+    "id": "nvidia/fourcastnet",
+    "name": "FourCastNet Global Weather (NGC)",
+    "sector": "Time-Series & Tabular",
+    "tasks": [
+      "time series forecasting"
+    ],
+    "description": "NVIDIA NGC physics-informed neural weather model for high-resolution global atmospheric forecasting and climate simulation.",
+    "hub": "NVIDIA NGC",
+    "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/modulus/models/modulus_fcn",
+    "min_vram_gb": 16.0,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.79,
+    "cpu_friendly": false,
+    "use_cases": [
+      "weather forecasting",
+      "climate modeling",
+      "geospatial simulation"
+    ],
+    "tags": [
+      "ngc",
+      "nvidia",
+      "weather",
+      "climate",
+      "forecasting",
+      "physics"
+    ],
+    "hardware_note": "~16 GB VRAM in FP16 for global 0.25-degree grid rollouts.",
+    "quickstart_cmd": "ngc registry model download-version nvidia/modulus/modulus_fcn"
+  },
+  {
+    "id": "nvidia/parakeet-tdt-0.6b-v2",
+    "name": "Parakeet TDT 0.6B ASR (NGC)",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition"
+    ],
+    "description": "NVIDIA NeMo / NGC fast-conformer speech recognition checkpoint with accurate punctuation and timestamps.",
+    "hub": "NVIDIA NGC",
+    "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/parakeet-tdt-0.6b-v2",
+    "min_vram_gb": 2.0,
+    "license": "CC-BY-4.0",
+    "formats": [
+      "PyTorch",
+      "ONNX"
+    ],
+    "popularity_score": 0.86,
+    "cpu_friendly": true,
+    "use_cases": [
+      "speech to text",
+      "meeting transcription",
+      "subtitles"
+    ],
+    "tags": [
+      "ngc",
+      "nvidia",
+      "nemo",
+      "asr",
+      "speech"
+    ],
+    "hardware_note": "~2 GB VRAM FP16; exports to ONNX for CPU/Riva.",
+    "quickstart_cmd": "ngc registry model download-version nvidia/nemo/parakeet-tdt-0.6b-v2"
+  },
+  {
+    "id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "name": "Qwen2.5-VL-7B-Instruct (ModelScope)",
+    "sector": "Computer Vision",
+    "tasks": [
+      "OCR",
+      "image classification"
+    ],
+    "description": "Alibaba ModelScope vision-language model excelling at document OCR, invoice parsing, chart reading, and visual grounding.",
+    "hub": "ModelScope",
+    "url": "https://www.modelscope.ai/models/Qwen/Qwen2.5-VL-7B-Instruct",
+    "min_vram_gb": 16.0,
+    "license": "Apache-2.0",
+    "formats": [
+      "SafeTensors",
+      "PyTorch"
+    ],
+    "popularity_score": 0.9,
+    "cpu_friendly": false,
+    "use_cases": [
+      "document ocr",
+      "invoice extraction",
+      "visual question answering"
+    ],
+    "tags": [
+      "modelscope",
+      "qwen",
+      "ocr",
+      "vlm",
+      "document"
+    ],
+    "hardware_note": "~16 GB VRAM in BF16; ~6 GB in AWQ/GPTQ 4-bit.",
+    "quickstart_cmd": "modelscope download --model Qwen/Qwen2.5-VL-7B-Instruct"
+  },
+  {
+    "id": "iic/SenseVoiceSmall",
+    "name": "SenseVoiceSmall (ModelScope)",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "speech recognition",
+      "audio classification"
+    ],
+    "description": "Multilingual speech recognition, emotion recognition, and audio event detection model from FunAudioLLM on ModelScope.",
+    "hub": "ModelScope",
+    "url": "https://www.modelscope.ai/models/iic/SenseVoiceSmall",
+    "min_vram_gb": 1.0,
+    "license": "MIT",
+    "formats": [
+      "PyTorch",
+      "ONNX"
+    ],
+    "popularity_score": 0.85,
+    "cpu_friendly": true,
+    "use_cases": [
+      "multilingual asr",
+      "voice emotion",
+      "fast transcription"
+    ],
+    "tags": [
+      "modelscope",
+      "asr",
+      "speech",
+      "onnx",
+      "cpu"
+    ],
+    "hardware_note": "~1 GB RAM on CPU with ONNX Runtime; ultra-low latency.",
+    "quickstart_cmd": "modelscope download --model iic/SenseVoiceSmall"
+  },
+  {
+    "id": "pytorch/vision-resnet50",
+    "name": "ResNet-50 (PyTorch Hub)",
+    "sector": "Computer Vision",
+    "tasks": [
+      "image classification"
+    ],
+    "description": "Reproducible ImageNet-1K ResNet-50 backbone loadable in one line via torch.hub.load for transfer learning and classification.",
+    "hub": "PyTorch Hub",
+    "url": "https://pytorch.org/hub/pytorch_vision_resnet/",
+    "min_vram_gb": 0.5,
+    "license": "BSD-3-Clause",
+    "formats": [
+      "PyTorch",
+      "ONNX"
+    ],
+    "popularity_score": 0.9,
+    "cpu_friendly": true,
+    "use_cases": [
+      "image classification",
+      "feature extraction",
+      "transfer learning"
+    ],
+    "tags": [
+      "pytorch-hub",
+      "resnet",
+      "vision",
+      "cpu"
+    ],
+    "hardware_note": "<500 MB RAM on CPU; ~1 GB VRAM for batched GPU inference.",
+    "quickstart_cmd": "python -c \"import torch; m = torch.hub.load('pytorch/vision', 'resnet50', pretrained=True)\""
+  },
+  {
+    "id": "facebookresearch/dinov2",
+    "name": "DINOv2 Vision Backbone (PyTorch Hub)",
+    "sector": "Computer Vision",
+    "tasks": [
+      "image classification",
+      "semantic segmentation"
+    ],
+    "description": "Self-supervised Vision Transformer from Meta AI on PyTorch Hub producing general-purpose visual features without fine-tuning.",
+    "hub": "PyTorch Hub",
+    "url": "https://pytorch.org/hub/facebookresearch_dinov2_vitb14/",
+    "min_vram_gb": 2.0,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch"
+    ],
+    "popularity_score": 0.89,
+    "cpu_friendly": true,
+    "use_cases": [
+      "visual search",
+      "defect similarity",
+      "dense segmentation"
+    ],
+    "tags": [
+      "pytorch-hub",
+      "dinov2",
+      "vit",
+      "vision"
+    ],
+    "hardware_note": "ViT-S/14 runs on CPU (~1 GB RAM); ViT-B/14 uses ~2 GB VRAM.",
+    "quickstart_cmd": "python -c \"import torch; m = torch.hub.load('facebookresearch/dinov2', 'dinov2_vits14')\""
+  },
+  {
+    "id": "onnxmodelzoo/yolov4",
+    "name": "YOLOv4 (ONNX Model Zoo)",
+    "sector": "Computer Vision",
+    "tasks": [
+      "object detection"
+    ],
+    "description": "Pre-converted cross-platform ONNX object detector from the ONNX Model Zoo for C++, mobile, and edge deployment.",
+    "hub": "ONNX Model Zoo",
+    "url": "https://huggingface.co/onnxmodelzoo/yolov4",
+    "min_vram_gb": 1.0,
+    "license": "MIT",
+    "formats": [
+      "ONNX"
+    ],
+    "popularity_score": 0.83,
+    "cpu_friendly": true,
+    "use_cases": [
+      "real-time object detection",
+      "edge camera",
+      "c++ deployment"
+    ],
+    "tags": [
+      "onnx",
+      "yolo",
+      "detection",
+      "edge",
+      "cpu"
+    ],
+    "hardware_note": "<1 GB RAM with ONNX Runtime on CPU or DirectML/TensorRT.",
+    "quickstart_cmd": "hf download onnxmodelzoo/yolov4 yolov4.onnx"
+  },
+  {
+    "id": "onnxmodelzoo/roberta-base-11",
+    "name": "RoBERTa-base (ONNX Model Zoo)",
+    "sector": "Embeddings & RAG",
+    "tasks": [
+      "text embeddings"
+    ],
+    "description": "Pre-exported ONNX RoBERTa-base encoder for hardware-agnostic NLP feature extraction and classification in C++/Python.",
+    "hub": "ONNX Model Zoo",
+    "url": "https://huggingface.co/onnxmodelzoo/roberta-base-11",
+    "min_vram_gb": 1.0,
+    "license": "MIT",
+    "formats": [
+      "ONNX"
+    ],
+    "popularity_score": 0.78,
+    "cpu_friendly": true,
+    "use_cases": [
+      "text classification",
+      "cpu nlp",
+      "onnx inference"
+    ],
+    "tags": [
+      "onnx",
+      "roberta",
+      "nlp",
+      "cpu"
+    ],
+    "hardware_note": "~600 MB RAM on CPU via ONNX Runtime.",
+    "quickstart_cmd": "hf download onnxmodelzoo/roberta-base-11 roberta-base-11.onnx"
+  },
+  {
+    "id": "civitai/juggernaut-xl",
+    "name": "Juggernaut XL (Civitai)",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "text to image"
+    ],
+    "description": "Community SDXL photorealistic diffusion checkpoint on Civitai for high-detail product, portrait, and scene generation.",
+    "hub": "Civitai",
+    "url": "https://civitai.com/models/133005/juggernaut-xl",
+    "min_vram_gb": 8.0,
+    "license": "CreativeML Open RAIL++-M",
+    "formats": [
+      "SafeTensors"
+    ],
+    "popularity_score": 0.93,
+    "cpu_friendly": false,
+    "use_cases": [
+      "photorealistic image generation",
+      "product renders",
+      "diffusion checkpoint"
+    ],
+    "tags": [
+      "civitai",
+      "sdxl",
+      "diffusion",
+      "checkpoint",
+      "lora"
+    ],
+    "hardware_note": "~8 GB VRAM in FP16 with Diffusers or ComfyUI.",
+    "quickstart_cmd": "# Download SafeTensors checkpoint from https://civitai.com/models/133005/juggernaut-xl"
+  },
+  {
+    "id": "civitai/flux-1-dev",
+    "name": "FLUX.1-dev Checkpoints (Civitai)",
+    "sector": "Image, Video & 3D",
+    "tasks": [
+      "text to image"
+    ],
+    "description": "Civitai hub page for FLUX.1-dev base checkpoints, LoRAs, and ControlNet adapters for high-fidelity prompt following.",
+    "hub": "Civitai",
+    "url": "https://civitai.com/models/618692/flux",
+    "min_vram_gb": 12.0,
+    "license": "FLUX.1-dev Non-Commercial License",
+    "formats": [
+      "SafeTensors",
+      "GGUF"
+    ],
+    "popularity_score": 0.95,
+    "cpu_friendly": false,
+    "use_cases": [
+      "image generation",
+      "lora fine-tuning",
+      "controlnet"
+    ],
+    "tags": [
+      "civitai",
+      "flux",
+      "diffusion",
+      "lora",
+      "controlnet"
+    ],
+    "hardware_note": "~12 GB VRAM in FP8/GGUF Q4; ~24 GB VRAM in BF16.",
+    "quickstart_cmd": "# Download FLUX.1-dev SafeTensors/GGUF from https://civitai.com/models/618692/flux"
+  },
+  {
+    "id": "papers/sam2-hiera-large",
+    "name": "SAM 2 (Papers with Code / HF Papers)",
+    "sector": "Computer Vision",
+    "tasks": [
+      "promptable segmentation",
+      "semantic segmentation"
+    ],
+    "description": "Meta's Segment Anything Model 2 for real-time promptable image and video object segmentation with official paper and weights.",
+    "hub": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2408.00714",
+    "min_vram_gb": 4.0,
+    "license": "Apache-2.0",
+    "formats": [
+      "PyTorch",
+      "SafeTensors"
+    ],
+    "popularity_score": 0.94,
+    "cpu_friendly": false,
+    "use_cases": [
+      "video segmentation",
+      "object masks",
+      "interactive labeling"
+    ],
+    "tags": [
+      "papers",
+      "sam2",
+      "segmentation",
+      "vision",
+      "video"
+    ],
+    "hardware_note": "~4 GB VRAM for Hiera-Tiny/Small; ~8 GB VRAM for Hiera-Large.",
+    "quickstart_cmd": "hf download facebook/sam2-hiera-large"
+  },
+  {
+    "id": "papers/deepseek-r1",
+    "name": "DeepSeek-R1 (HF Trending Papers)",
+    "sector": "LLMs & Reasoning",
+    "tasks": [
+      "math reasoning",
+      "chat",
+      "code generation"
+    ],
+    "description": "Reasoning-trained open-weight model family with RL-emergent chain-of-thought and distilled 1.5B-70B checkpoints.",
+    "hub": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2501.12948",
+    "min_vram_gb": 2.0,
+    "license": "MIT",
+    "formats": [
+      "SafeTensors",
+      "GGUF"
+    ],
+    "popularity_score": 0.97,
+    "cpu_friendly": true,
+    "use_cases": [
+      "math reasoning",
+      "code reasoning",
+      "local distilled llm"
+    ],
+    "tags": [
+      "papers",
+      "deepseek",
+      "reasoning",
+      "mit",
+      "gguf"
+    ],
+    "hardware_note": "Distill-Qwen-1.5B runs in ~2 GB RAM/VRAM; full 671B requires multi-GPU.",
+    "quickstart_cmd": "hf download deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  {
+    "id": "google/yamnet/tensorflow2/yamnet",
+    "name": "yamnet · yamnet",
+    "sector": "Audio & Speech",
+    "tasks": [
+      "audio classification",
+      "sound event recognition"
+    ],
+    "description": "An audio event classifier trained on the AudioSet dataset to predict audio events from the AudioSet ontology.",
+    "hub": "TensorFlow Hub",
+    "url": "https://www.kaggle.com/models/google/yamnet/tensorflow2/yamnet",
+    "min_vram_gb": null,
+    "license": "Apache 2.0",
+    "formats": [
+      "TensorFlow"
+    ],
+    "popularity_score": 0.0,
+    "cpu_friendly": false,
+    "use_cases": [],
+    "tags": [
+      "audio",
+      "audio event classification"
+    ],
+    "revision": "",
+    "gated": false,
+    "hardware_note": "",
+    "download_files": [],
+    "quickstart_cmd": "python -c \"import kagglehub; kagglehub.model_download('google/yamnet/tensorflow2/yamnet')\"",
+    "live": false,
+    "kind": "model"
+  }
+]
